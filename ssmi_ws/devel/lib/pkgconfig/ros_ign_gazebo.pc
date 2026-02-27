@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_gazebo/lib/pkgconfig/ros_ign_gazebo.pc

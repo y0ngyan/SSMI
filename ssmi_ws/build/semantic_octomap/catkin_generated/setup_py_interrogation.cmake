@@ -1,0 +1,7 @@
+set(semantic_octomap_SETUP_PY_SETUP_MODULE "distutils.core")
+set(semantic_octomap_SETUP_PY_VERSION "1.1.0")
+set(semantic_octomap_SETUP_PY_SCRIPTS "")
+set(semantic_octomap_SETUP_PY_PACKAGES "ssmi_sensors")
+set(semantic_octomap_SETUP_PY_PACKAGE_DIRS "scripts/ssmi_sensors")
+set(semantic_octomap_SETUP_PY_MODULES "")
+set(semantic_octomap_SETUP_PY_MODULE_DIRS "")

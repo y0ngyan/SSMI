@@ -1,0 +1,22 @@
+[  6%] [32mBuilding CXX object gtest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/ros_ign_bridge_lib.dir/src/convert.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/ros_ign_bridge_lib.dir/src/factories.cpp.o[0m
+[ 26%] [32m[1mLinking CXX shared library ../lib/libgtest.so[0m
+[ 26%] Built target gtest
+[ 33%] [32mBuilding CXX object gtest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[ 40%] [32m[1mLinking CXX shared library ../lib/libgtest_main.so[0m
+[ 40%] Built target gtest_main
+[ 53%] [32mBuilding CXX object CMakeFiles/ign_publisher.dir/test/publishers/ign_publisher.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/ros_publisher.dir/test/publishers/ros_publisher.cpp.o[0m
+[ 60%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_bridge/lib/ros_ign_bridge/ign_publisher[0m
+[ 60%] Built target ign_publisher
+[ 66%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_bridge/lib/ros_ign_bridge/ros_publisher[0m
+[ 66%] Built target ros_publisher
+[ 73%] [32m[1mLinking CXX shared library /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_bridge/lib/libros_ign_bridge_lib.so[0m
+[ 73%] Built target ros_ign_bridge_lib
+[ 80%] [32mBuilding CXX object CMakeFiles/parameter_bridge.dir/src/parameter_bridge.cpp.o[0m
+[ 86%] [32mBuilding CXX object CMakeFiles/static_bridge.dir/src/static_bridge.cpp.o[0m
+[ 93%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_bridge/lib/ros_ign_bridge/static_bridge[0m
+[100%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_bridge/lib/ros_ign_bridge/parameter_bridge[0m
+[100%] Built target static_bridge
+[100%] Built target parameter_bridge

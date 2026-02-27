@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_octomap/share/semantic_octomap/cmake/semantic_octomapConfig.cmake

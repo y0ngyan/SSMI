@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -shared -Wl,-soname,libgmock.so -o ../lib/libgmock.so "CMakeFiles/gmock.dir/src/gmock-all.cc.o"  -Wl,-rpath,/home/yy/graduate-thesis/SSMI-example/ssmi_ws/build/ros_ign_gazebo_demos/gtest/lib ../lib/libgtest.so -lpthread

@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_gazebo/share/ros_ign_gazebo/cmake/ros_ign_gazeboConfig-version.cmake

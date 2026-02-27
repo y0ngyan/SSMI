@@ -1,0 +1,12 @@
+[ 12%] [32mBuilding CXX object gtest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/image_bridge.dir/src/image_bridge.cpp.o[0m
+[ 37%] [32m[1mLinking CXX shared library ../lib/libgtest.so[0m
+[ 37%] Built target gtest
+[ 50%] [32mBuilding CXX object gtest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[ 62%] [32m[1mLinking CXX shared library ../lib/libgtest_main.so[0m
+[ 62%] Built target gtest_main
+[ 75%] [32mBuilding CXX object CMakeFiles/ign_publisher_image.dir/test/publishers/ign_publisher.cpp.o[0m
+[ 87%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image/lib/ros_ign_image/image_bridge[0m
+[ 87%] Built target image_bridge
+[100%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image/lib/ros_ign_image/ign_publisher_image[0m
+[100%] Built target ign_publisher_image

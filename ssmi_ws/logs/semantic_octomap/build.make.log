@@ -1,0 +1,21 @@
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[ 13%] Built target semantic_octomap
+[ 13%] Built target _semantic_octomap_generate_messages_check_deps_LE
+[ 13%] Built target _semantic_octomap_generate_messages_check_deps_GetRLE
+[ 13%] Built target _semantic_octomap_generate_messages_check_deps_RayRLE
+[ 47%] Built target semantic_octomap_generate_messages_cpp
+[ 47%] Built target semantic_octomap_generate_messages_py
+[ 65%] Built target semantic_octomap_generate_messages_eus
+[ 78%] Built target semantic_octomap_generate_messages_lisp
+[ 91%] Built target semantic_octomap_generate_messages_nodejs
+[ 91%] Built target semantic_octomap_generate_messages
+[100%] Built target semantic_octomap_node

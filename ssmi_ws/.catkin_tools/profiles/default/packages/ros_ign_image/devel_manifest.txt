@@ -1,0 +1,6 @@
+ros_gz/ros_ign_image
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image/lib/pkgconfig/ros_ign_image.pc /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/pkgconfig/ros_ign_image.pc
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image/lib/ros_ign_image/image_bridge /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_image/image_bridge
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image/lib/ros_ign_image/ign_publisher_image /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_image/ign_publisher_image
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image/share/ros_ign_image/cmake/ros_ign_imageConfig.cmake /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/ros_ign_image/cmake/ros_ign_imageConfig.cmake
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image/share/ros_ign_image/cmake/ros_ign_imageConfig-version.cmake /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/ros_ign_image/cmake/ros_ign_imageConfig-version.cmake

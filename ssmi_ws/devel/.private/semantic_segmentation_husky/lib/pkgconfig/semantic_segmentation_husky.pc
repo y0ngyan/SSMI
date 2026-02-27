@@ -1,0 +1,8 @@
+prefix=/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_segmentation_husky
+
+Name: semantic_segmentation_husky
+Description: Description of semantic_segmentation_husky
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

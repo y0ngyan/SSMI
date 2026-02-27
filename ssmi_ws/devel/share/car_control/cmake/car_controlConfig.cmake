@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/car_control/share/car_control/cmake/car_controlConfig.cmake

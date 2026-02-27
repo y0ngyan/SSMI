@@ -1,0 +1,6 @@
+devel_space: /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel
+install: false
+install_space: /home/yy/graduate-thesis/SSMI-example/ssmi_ws/install
+profile: default
+source_space: /home/yy/graduate-thesis/SSMI-example/ssmi_ws/src
+workspace: /home/yy/graduate-thesis/SSMI-example/ssmi_ws

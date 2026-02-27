@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/catkin_tools/execution/executor.py", line 104, in async_job
+    transport, logger = await (
+  File "/usr/lib/python3/dist-packages/osrf_pycommon/process_utils/async_execute_process_asyncio/impl.py", line 135, in async_execute_process
+    transport, protocol = await _async_execute_process_pty(
+  File "/usr/lib/python3/dist-packages/osrf_pycommon/process_utils/async_execute_process_asyncio/impl.py", line 59, in _async_execute_process_pty
+    stdout_master, stdout_slave = pty.openpty()
+  File "/usr/lib/python3.8/pty.py", line 30, in openpty
+    master_fd, slave_name = _open_terminal()
+  File "/usr/lib/python3.8/pty.py", line 60, in _open_terminal
+    raise OSError('out of pty devices')
+OSError: out of pty devices
+

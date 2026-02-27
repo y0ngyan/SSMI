@@ -1,0 +1,8 @@
+prefix=/home/yy/graduate-thesis/SSMI-example/ssmi_ws/install
+
+Name: semantic_info_gathering
+Description: Description of semantic_info_gathering
+Version: 1.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lsemantic_info_gathering
+Requires: roscpp rospy std_srvs

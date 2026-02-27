@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_octomap/share/roseus/ros/semantic_octomap/manifest.l

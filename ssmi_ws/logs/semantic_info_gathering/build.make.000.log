@@ -1,0 +1,6 @@
+[ 20%] [32mBuilding CXX object CMakeFiles/exploration_cpp.dir/src/cpp/src/exploration/astar.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/exploration_cpp.dir/src/cpp/src/exploration/collision.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/exploration_cpp.dir/src/cpp/src/exploration/util.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/exploration_cpp.dir/src/cpp/src/exploration/python.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_info_gathering/lib/python3/dist-packages/_exploration_cpp.so[0m
+[100%] Built target exploration_cpp

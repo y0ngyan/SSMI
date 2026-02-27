@@ -1,0 +1,8 @@
+prefix=/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image
+
+Name: ros_ign_image
+Description: Description of ros_ign_image
+Version: 0.111.2
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

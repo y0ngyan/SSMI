@@ -1,0 +1,51 @@
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target _semantic_octomap_generate_messages_check_deps_GetRLE
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target _semantic_octomap_generate_messages_check_deps_RayRLE
+[  4%] [32mBuilding CXX object CMakeFiles/semantic_octomap.dir/src/semantic_octree/Semantics.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/semantic_octomap.dir/src/semantic_octomap_node/octomap_generator.cpp.o[0m
+[  8%] Built target _semantic_octomap_generate_messages_check_deps_LE
+[ 13%] [34m[1mGenerating EusLisp code from semantic_octomap/LE.msg[0m
+[ 17%] [34m[1mGenerating C++ code from semantic_octomap/LE.msg[0m
+[ 21%] [34m[1mGenerating Python from MSG semantic_octomap/RayRLE[0m
+[ 26%] [34m[1mGenerating Python from MSG semantic_octomap/LE[0m
+[ 30%] [34m[1mGenerating EusLisp code from semantic_octomap/RayRLE.msg[0m
+[ 34%] [34m[1mGenerating Lisp code from semantic_octomap/LE.msg[0m
+[ 39%] [34m[1mGenerating Javascript code from semantic_octomap/LE.msg[0m
+[ 43%] [34m[1mGenerating EusLisp code from semantic_octomap/GetRLE.srv[0m
+[ 47%] [34m[1mGenerating Lisp code from semantic_octomap/RayRLE.msg[0m
+[ 52%] [34m[1mGenerating EusLisp manifest code for semantic_octomap[0m
+[ 56%] [34m[1mGenerating Javascript code from semantic_octomap/RayRLE.msg[0m
+[ 60%] [34m[1mGenerating Python code from SRV semantic_octomap/GetRLE[0m
+[ 65%] [34m[1mGenerating Lisp code from semantic_octomap/GetRLE.srv[0m
+[ 69%] [34m[1mGenerating Javascript code from semantic_octomap/GetRLE.srv[0m
+[ 73%] [34m[1mGenerating C++ code from semantic_octomap/RayRLE.msg[0m
+[ 78%] [34m[1mGenerating C++ code from semantic_octomap/GetRLE.srv[0m
+[ 78%] Built target semantic_octomap_generate_messages_lisp
+[ 78%] Built target semantic_octomap_generate_messages_nodejs
+[ 82%] [34m[1mGenerating Python srv __init__.py for semantic_octomap[0m
+[ 86%] [34m[1mGenerating Python msg __init__.py for semantic_octomap[0m
+[ 86%] Built target semantic_octomap_generate_messages_cpp
+[ 86%] Built target semantic_octomap_generate_messages_py
+[ 86%] Built target semantic_octomap_generate_messages_eus
+[ 86%] Built target semantic_octomap_generate_messages
+In file included from [01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/include/semantic_octree/SemanticOcTree.h:212[m[K,
+                 from [01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/include/semantic_octomap_node/octomap_generator.h:6[m[K,
+                 from [01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/src/semantic_octomap_node/octomap_generator.cpp:1[m[K:
+[01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/include/semantic_octree/SemanticOcTree.hxx:[m[K In member function ‘[01m[Kbool octomap::SemanticOcTree<SEMANTICS>::checkNeedsUpdate(const octomap::SemanticOcTreeNode<SEMANTICS>*, float, const SEMANTICS&, float, SEMANTICS&, float&) [with SEMANTICS = octomap::SemanticsLogOdds][m[K’:
+[01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/include/semantic_octree/SemanticOcTree.hxx:519:5:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+  519 |     [01;35m[K}[m[K
+      |     [01;35m[K^[m[K
+[ 91%] [32m[1mLinking CXX shared library /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_octomap/lib/libsemantic_octomap.so[0m
+[ 91%] Built target semantic_octomap
+[ 95%] [32mBuilding CXX object CMakeFiles/semantic_octomap_node.dir/src/semantic_octomap_node/octomap_generator_ros.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_octomap/lib/semantic_octomap/semantic_octomap_node[0m
+[100%] Built target semantic_octomap_node

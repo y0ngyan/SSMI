@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_info_gathering/share/semantic_info_gathering/cmake/semantic_info_gatheringConfig.cmake

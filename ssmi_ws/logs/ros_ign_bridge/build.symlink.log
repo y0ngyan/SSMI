@@ -1,0 +1,8 @@
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/libros_ign_bridge_lib.so
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_bridge/static_bridge
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_bridge/parameter_bridge
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_bridge/ros_publisher
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_bridge/ign_publisher
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/pkgconfig/ros_ign_bridge.pc
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/ros_ign_bridge/cmake/ros_ign_bridgeConfig.cmake
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/ros_ign_bridge/cmake/ros_ign_bridgeConfig-version.cmake

@@ -1,0 +1,5 @@
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/pkgconfig/ros_ign_image.pc
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_image/image_bridge
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_image/ign_publisher_image
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/ros_ign_image/cmake/ros_ign_imageConfig.cmake
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/ros_ign_image/cmake/ros_ign_imageConfig-version.cmake

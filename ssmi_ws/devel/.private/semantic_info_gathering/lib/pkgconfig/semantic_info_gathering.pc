@@ -1,0 +1,8 @@
+prefix=/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_info_gathering
+
+Name: semantic_info_gathering
+Description: Description of semantic_info_gathering
+Version: 1.0.0
+Cflags: -I/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Planning/src/cpp/inc -I/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Planning/deps/pybind11/include
+Libs: -L${prefix}/lib -lsemantic_info_gathering
+Requires: roscpp rospy std_srvs

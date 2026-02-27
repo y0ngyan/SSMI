@@ -1,0 +1,7 @@
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/libpower_diagram_control.so
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/libDDControl.so
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/car_control/dd_control_node
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/car_control/power_diagram_node
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/pkgconfig/car_control.pc
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/car_control/cmake/car_controlConfig.cmake
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/car_control/cmake/car_controlConfig-version.cmake

@@ -1,0 +1,4 @@
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/ros_ign_gazebo/create
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/lib/pkgconfig/ros_ign_gazebo.pc
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/ros_ign_gazebo/cmake/ros_ign_gazeboConfig-version.cmake
+Symlinking /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/share/ros_ign_gazebo/cmake/ros_ign_gazeboConfig.cmake

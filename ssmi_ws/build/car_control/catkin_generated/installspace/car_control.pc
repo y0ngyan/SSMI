@@ -1,0 +1,8 @@
+prefix=/home/yy/graduate-thesis/SSMI-example/ssmi_ws/install
+
+Name: car_control
+Description: Description of car_control
+Version: 1.0.0
+Cflags: -I/usr/include/eigen3
+Libs: -L${prefix}/lib 
+Requires: roscpp nav_msgs std_msgs tf

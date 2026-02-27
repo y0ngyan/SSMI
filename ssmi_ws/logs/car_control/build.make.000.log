@@ -1,0 +1,62 @@
+[ 12%] [32mBuilding CXX object CMakeFiles/DDControl.dir/src/DDControl.cpp.o[0m
+[ 12%] Built target roscpp_generate_messages_cpp
+[ 12%] Built target roscpp_generate_messages_eus
+[ 25%] [32mBuilding CXX object CMakeFiles/power_diagram_control.dir/src/power_diagram_control.cpp.o[0m
+[ 25%] Built target rosgraph_msgs_generate_messages_py
+[ 25%] Built target std_msgs_generate_messages_eus
+[ 25%] Built target std_msgs_generate_messages_nodejs
+[ 25%] Built target std_msgs_generate_messages_cpp
+[ 25%] Built target std_msgs_generate_messages_lisp
+[ 25%] Built target roscpp_generate_messages_lisp
+[ 25%] Built target std_msgs_generate_messages_py
+[ 25%] Built target roscpp_generate_messages_nodejs
+[ 25%] Built target rosgraph_msgs_generate_messages_cpp
+[ 25%] Built target rosgraph_msgs_generate_messages_eus
+[ 25%] Built target roscpp_generate_messages_py
+[ 25%] Built target rosgraph_msgs_generate_messages_nodejs
+[ 25%] Built target nav_msgs_generate_messages_cpp
+[ 25%] Built target rosgraph_msgs_generate_messages_lisp
+[ 25%] Built target nav_msgs_generate_messages_eus
+[ 25%] Built target nav_msgs_generate_messages_lisp
+[ 25%] Built target nav_msgs_generate_messages_nodejs
+[ 25%] Built target nav_msgs_generate_messages_py
+[ 25%] Built target geometry_msgs_generate_messages_cpp
+[ 25%] Built target geometry_msgs_generate_messages_eus
+[ 25%] Built target geometry_msgs_generate_messages_lisp
+[ 25%] Built target geometry_msgs_generate_messages_py
+[ 25%] Built target actionlib_msgs_generate_messages_cpp
+[ 25%] Built target actionlib_msgs_generate_messages_eus
+[ 25%] Built target geometry_msgs_generate_messages_nodejs
+[ 25%] Built target actionlib_msgs_generate_messages_lisp
+[ 25%] Built target tf_generate_messages_cpp
+[ 25%] Built target actionlib_msgs_generate_messages_nodejs
+[ 25%] Built target actionlib_msgs_generate_messages_py
+[ 25%] Built target tf_generate_messages_eus
+[ 25%] Built target tf_generate_messages_lisp
+[ 25%] Built target tf_generate_messages_nodejs
+[ 25%] Built target tf_generate_messages_py
+[ 25%] Built target sensor_msgs_generate_messages_eus
+[ 25%] Built target sensor_msgs_generate_messages_lisp
+[ 25%] Built target sensor_msgs_generate_messages_cpp
+[ 25%] Built target sensor_msgs_generate_messages_nodejs
+[ 25%] Built target actionlib_generate_messages_eus
+[ 25%] Built target actionlib_generate_messages_cpp
+[ 25%] Built target sensor_msgs_generate_messages_py
+[ 25%] Built target actionlib_generate_messages_lisp
+[ 25%] Built target actionlib_generate_messages_nodejs
+[ 25%] Built target actionlib_generate_messages_py
+[ 25%] Built target tf2_msgs_generate_messages_cpp
+[ 25%] Built target tf2_msgs_generate_messages_eus
+[ 25%] Built target tf2_msgs_generate_messages_py
+[ 25%] Built target tf2_msgs_generate_messages_nodejs
+[ 25%] Built target tf2_msgs_generate_messages_lisp
+[ 37%] [32m[1mLinking CXX shared library /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/car_control/lib/libpower_diagram_control.so[0m
+[ 37%] Built target power_diagram_control
+[ 50%] [32m[1mLinking CXX shared library /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/car_control/lib/libDDControl.so[0m
+[ 50%] Built target DDControl
+[ 75%] [32mBuilding CXX object CMakeFiles/power_diagram_node.dir/src/power_diagram_node.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/dd_control_node.dir/src/dd_control_node.cpp.o[0m
+[ 87%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/car_control/lib/car_control/dd_control_node[0m
+[100%] [32m[1mLinking CXX executable /home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/car_control/lib/car_control/power_diagram_node[0m
+[100%] Built target dd_control_node
+[100%] Built target power_diagram_node

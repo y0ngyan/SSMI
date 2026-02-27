@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_image/share/ros_ign_image/cmake/ros_ign_imageConfig.cmake

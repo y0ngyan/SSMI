@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_info_gathering/lib/semantic_info_gathering/path_navigation_node_position.py

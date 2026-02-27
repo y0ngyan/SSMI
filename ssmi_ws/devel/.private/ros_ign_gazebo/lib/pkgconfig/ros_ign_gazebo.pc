@@ -1,0 +1,8 @@
+prefix=/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/ros_ign_gazebo
+
+Name: ros_ign_gazebo
+Description: Description of ros_ign_gazebo
+Version: 0.111.2
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

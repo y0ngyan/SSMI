@@ -1,0 +1,7 @@
+In file included from [01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/include/semantic_octree/SemanticOcTree.h:212[m[K,
+                 from [01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/include/semantic_octomap_node/octomap_generator.h:6[m[K,
+                 from [01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/src/semantic_octomap_node/octomap_generator.cpp:1[m[K:
+[01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/include/semantic_octree/SemanticOcTree.hxx:[m[K In member function ‘[01m[Kbool octomap::SemanticOcTree<SEMANTICS>::checkNeedsUpdate(const octomap::SemanticOcTreeNode<SEMANTICS>*, float, const SEMANTICS&, float, SEMANTICS&, float&) [with SEMANTICS = octomap::SemanticsLogOdds][m[K’:
+[01m[K/home/yy/graduate-thesis/SSMI-example/ssmi_ws/src/SSMI/SSMI-Mapping/include/semantic_octree/SemanticOcTree.hxx:519:5:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+  519 |     [01;35m[K}[m[K
+      |     [01;35m[K^[m[K

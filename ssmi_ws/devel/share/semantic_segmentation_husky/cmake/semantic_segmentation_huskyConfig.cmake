@@ -1,0 +1,1 @@
+/home/yy/graduate-thesis/SSMI-example/ssmi_ws/devel/.private/semantic_segmentation_husky/share/semantic_segmentation_husky/cmake/semantic_segmentation_huskyConfig.cmake

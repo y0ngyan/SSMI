@@ -1,0 +1,7 @@
+set(semantic_info_gathering_SETUP_PY_SETUP_MODULE "distutils.core")
+set(semantic_info_gathering_SETUP_PY_VERSION "1.0.0")
+set(semantic_info_gathering_SETUP_PY_SCRIPTS "")
+set(semantic_info_gathering_SETUP_PY_PACKAGES "ssmi_utilities;ssmi_footprints;ssmi_planners;ssmi_mapping")
+set(semantic_info_gathering_SETUP_PY_PACKAGE_DIRS "src/ssmi_utilities;src/ssmi_footprints;src/ssmi_planners;src/ssmi_mapping")
+set(semantic_info_gathering_SETUP_PY_MODULES "")
+set(semantic_info_gathering_SETUP_PY_MODULE_DIRS "")
